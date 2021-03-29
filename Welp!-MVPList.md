@@ -11,6 +11,6 @@ Welp is an app that allows users to read and reviews of their local restaurant. 
   * Logged in users will be able to edit/delete a review that belongs to that user.
  
 
-# Feature 4. Users will be able to rate other profiles.
-  * All users will be able to view a restaurants profile page.
+# Feature 4. Search
+  * Users will be able to search for restaurants by name, food-style(ex. Italian, Soul Food)  and rating.
   
